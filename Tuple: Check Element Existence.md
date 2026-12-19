@@ -21,6 +21,8 @@ print("Is 8 in tuple?", 8 in x)
 
 ## Output
 
+![Output Screenshot](outputs/tuple_element_existence.png)
+
 ```text
 Tuple: ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 12)
 Is 'n' in tuple? True

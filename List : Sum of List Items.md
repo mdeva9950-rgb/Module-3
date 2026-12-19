@@ -19,6 +19,8 @@ print("Sum of list items:", total)
 
 ## Output
 
+![Output Screenshot](outputs/sum_of_list_items.png)
+
 ```text
 List: [10, 20, 30, 40, 50]
 Sum of list items: 150

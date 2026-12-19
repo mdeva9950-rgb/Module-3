@@ -25,6 +25,8 @@ else:
 
 ## Output
 
+![Output Screenshot](outputs/string_palindrome_check.png)
+
 ```text
 google is not a palindrome
 ```

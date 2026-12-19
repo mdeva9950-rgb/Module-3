@@ -30,6 +30,8 @@ print("Words without the letter 'e':", l1)
 
 ## Output
 
+![Output Screenshot](outputs/regex_filter_words_without_e.png)
+
 ```text
 Words without the letter 'e': ['goal', 'sit']
 ```

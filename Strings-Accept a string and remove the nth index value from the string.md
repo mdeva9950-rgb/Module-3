@@ -33,6 +33,8 @@ print("Modified string:", result)
 
 ## Output
 
+![Output Screenshot](outputs/remove_nth_index_char.png)
+
 ```text
 Enter a string: Python
 Enter the index to remove: 2
