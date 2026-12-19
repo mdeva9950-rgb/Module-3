@@ -32,10 +32,6 @@ print("Words without the letter 'e':", l1)
 
 ![Output Screenshot](outputs/regex_filter_words_without_e.png)
 
-```text
-Words without the letter 'e': ['goal', 'sit']
-```
-
 ## Result
 
 Thus, the Python program to filter words without the letter `'e'` using regular expressions was executed successfully and the output was verified.

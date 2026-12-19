@@ -23,12 +23,6 @@ print("Is 8 in tuple?", 8 in x)
 
 ![Output Screenshot](outputs/tuple_element_existence.png)
 
-```text
-Tuple: ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 12)
-Is 'n' in tuple? True
-Is 8 in tuple? True
-```
-
 ## Result
 
 Thus, the Python program to check whether `'n'` and `8` exist in the tuple using the `in` operator was executed successfully and the output was verified.

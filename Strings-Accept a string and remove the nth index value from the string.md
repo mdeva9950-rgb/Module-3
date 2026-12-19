@@ -35,12 +35,6 @@ print("Modified string:", result)
 
 ![Output Screenshot](outputs/remove_nth_index_char.png)
 
-```text
-Enter a string: Python
-Enter the index to remove: 2
-Modified string: Pyhon
-```
-
 ## Result
 
 Thus, the Python program to accept a string and remove the character at the specified index was executed successfully and the output was verified.

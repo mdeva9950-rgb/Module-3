@@ -21,11 +21,6 @@ print("Sum of list items:", total)
 
 ![Output Screenshot](outputs/sum_of_list_items.png)
 
-```text
-List: [10, 20, 30, 40, 50]
-Sum of list items: 150
-```
-
 ## Result
 
 Thus, the Python program to calculate the sum of all items in a list using the built-in `sum()` function was executed successfully and the output was verified.
